@@ -1,19 +1,19 @@
 ---
-id: "{{id}}"
+id:
 status: todo
-sprint: "[[{{sprint}}]]"
-assignee: "{{assignee}}"
+sprint: "[[Templates/Sprint]]"
+assignee:
 priority: medium
 tags:
   - task
-created: "{{date}}"
+created:
 ---
 
-# {{id}} {{title}}
+# {ID} {Title}
 
 ## Description
 
-_What needs to be done and why._
+_What needs to be done and why. Include context, background, and motivation._
 
 ## Acceptance Criteria
 
@@ -23,9 +23,13 @@ _What needs to be done and why._
 
 ## Technical Notes
 
-_Implementation approach, dependencies, relevant links._
+_Implementation approach, architecture decisions, dependencies, and relevant links._
+
+### Dependencies
+
+- [[Related Task]] — how it relates
 
 ## Progress
 
-### {{date}}
-- Created task
+### {date}
+- Created task — {assignee}

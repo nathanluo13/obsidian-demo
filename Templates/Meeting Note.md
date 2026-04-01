@@ -1,31 +1,30 @@
 ---
-date: "{{date}}"
+date:
 attendees:
-  - "{{attendee}}"
-type: "{{type}}"
+  -
+type:
 tags:
   - meeting
 ---
 
-# {{date}} {{type}}
+# {date} {type}
 
 ## Attendees
 
-- {{attendee}}
+- {attendee}
 
 ## Agenda
 
-1. {{item}}
+1. {item}
 
-## Notes
+## Discussion
 
-_Meeting notes here._
+_Notes from the meeting._
+
+## Decisions
+
+- {decision} — see [[{related decision record}]]
 
 ## Action Items
 
-- [ ] {{action}} — @{{owner}}
-
-## Linked
-
-- Tasks: [[{{task}}]]
-- Decisions: [[{{decision}}]]
+- [ ] {action} — @{owner}, relates to [[{task}]]
